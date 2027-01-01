@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "webtoon-page-turner"
+version = "0.1.0"
+description = "Convert local scrolling-image archives into page-turn CBZs"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "XENOGI"}]
+dependencies = ["Pillow>=10,<14"]
+keywords = ["cbz", "comics", "webtoon", "offline"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+]
+
+[project.scripts]
+webtoon-page-turner = "webtoon_page_turner.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
